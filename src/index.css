@@ -3,20 +3,20 @@
 @custom-variant landscape-phone (@media (orientation: landscape) and (max-height: 600px));
 
 @theme {
-  --color-sand: #f4ecdb;
-  --color-paper: #fbf6ea;
-  --color-surface: #fffdf7;
-  --color-ink: #221e18;
-  --color-ink-soft: #6e6555;
-  --color-ink-faint: #9c927e;
-  --color-line: #e6dbc4;
-  --color-line-strong: #d8cab0;
+  --color-sand: #f8ebee;
+  --color-paper: #fdf4f6;
+  --color-surface: #fffafb;
+  --color-ink: #2b1d23;
+  --color-ink-soft: #735a64;
+  --color-ink-faint: #a28b95;
+  --color-line: #f1dce3;
+  --color-line-strong: #e5c5d0;
 
-  --color-ocean: #0e4f4a;
-  --color-ocean-deep: #0a3b37;
-  --color-ocean-soft: #1c6b63;
-  --color-coral: #dd6444;
-  --color-coral-soft: #ec8a70;
+  --color-berry: #a8325f;
+  --color-berry-deep: #7a2146;
+  --color-berry-soft: #c24f7c;
+  --color-coral: #d94f34;
+  --color-coral-soft: #f08a6e;
   --color-sun: #e8a33d;
   --color-sea: #2e7da1;
   --color-plum: #8b5a8f;
@@ -27,8 +27,8 @@
 
   --radius-card: 1.25rem;
 
-  --shadow-card: 0 1px 2px rgba(34, 30, 24, 0.04), 0 12px 28px -16px rgba(34, 30, 24, 0.22);
-  --shadow-float: 0 8px 24px -8px rgba(34, 30, 24, 0.18), 0 32px 64px -24px rgba(10, 59, 55, 0.32);
+  --shadow-card: 0 1px 2px rgba(43, 29, 35, 0.04), 0 12px 28px -16px rgba(43, 29, 35, 0.22);
+  --shadow-float: 0 8px 24px -8px rgba(43, 29, 35, 0.18), 0 32px 64px -24px rgba(122, 33, 70, 0.32);
 
   --animate-rise: rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
@@ -150,7 +150,7 @@
   }
 
   ::selection {
-    background: var(--color-ocean);
+    background: var(--color-berry);
     color: var(--color-paper);
   }
 }

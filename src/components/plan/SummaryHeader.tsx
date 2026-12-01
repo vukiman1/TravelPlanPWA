@@ -12,7 +12,7 @@ export function SummaryHeader({ summary }: SummaryHeaderProps) {
   const fillClassName = summary.isOverBudget ? 'bg-coral' : summary.isNearLimit ? 'bg-sun' : 'bg-[#74c9a6]'
 
   return (
-    <section className="relative overflow-hidden rounded-card bg-gradient-to-br from-ocean-deep via-ocean to-ocean-soft p-6 text-paper shadow-float animate-rise sm:p-8">
+    <section className="relative overflow-hidden rounded-card bg-gradient-to-br from-berry-deep via-berry to-berry-soft p-6 text-paper shadow-float animate-rise sm:p-8">
       <div className="pointer-events-none absolute -right-10 -top-12 size-44 rounded-full bg-sun/25 blur-2xl" />
       <div className="pointer-events-none absolute right-5 top-5 size-14 rounded-full bg-sun/80 sm:size-20" />
 

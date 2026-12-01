@@ -29,7 +29,7 @@ export function ViewSwitcher({ value, onChange, className }: ViewSwitcherProps) 
     <div className={cn('relative flex rounded-full border border-line bg-surface p-1 shadow-card', className)}>
       <span
         aria-hidden
-        className="absolute inset-y-1 left-1 rounded-full bg-ocean shadow-sm transition-transform duration-300 ease-out"
+        className="absolute inset-y-1 left-1 rounded-full bg-berry shadow-sm transition-transform duration-300 ease-out"
         style={{ width: 'calc((100% - 0.5rem) / 3)', transform: `translateX(calc(${activeIndex} * 100%))` }}
       />
       {VIEW_OPTIONS.map((option) => {

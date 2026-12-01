@@ -10,8 +10,8 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 const VARIANT_CLASS: Record<ButtonVariant, string> = {
-  primary: 'bg-ocean text-paper hover:bg-ocean-deep shadow-sm',
-  secondary: 'bg-surface text-ink border border-line-strong hover:border-ocean/40',
+  primary: 'bg-berry text-paper hover:bg-berry-deep shadow-sm',
+  secondary: 'bg-surface text-ink border border-line-strong hover:border-berry/40',
   ghost: 'text-ink-soft hover:bg-ink/5',
   danger: 'text-coral border border-coral/30 hover:bg-coral/10',
 }
@@ -27,7 +27,7 @@ export function Button({ variant = 'primary', size = 'md', className, type = 'bu
       type={type}
       className={cn(
         'inline-flex items-center justify-center font-medium transition active:scale-[0.97]',
-        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean/40',
+        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-berry/40',
         'disabled:pointer-events-none disabled:opacity-50',
         VARIANT_CLASS[variant],
         SIZE_CLASS[size],

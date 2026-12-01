@@ -105,7 +105,7 @@ export function ItemModal({ open, onOpenChange, item, defaultDay, dayCount, onSu
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-50 bg-ocean-deep/45 backdrop-blur-sm data-[state=open]:animate-[fade_.15s_ease-out] data-[state=closed]:animate-[fade-out_.15s_ease-in]" />
+        <Dialog.Overlay className="fixed inset-0 z-50 bg-berry-deep/45 backdrop-blur-sm data-[state=open]:animate-[fade_.15s_ease-out] data-[state=closed]:animate-[fade-out_.15s_ease-in]" />
         <Dialog.Content
           aria-describedby={undefined}
           // Close only via X, Hủy, or Escape — an outside tap (e.g. dismissing the
@@ -219,7 +219,7 @@ export function ItemModal({ open, onOpenChange, item, defaultDay, dayCount, onSu
                 id="item-note"
                 rows={2}
                 value={form.note}
-                placeholder="VD: Nhà hàng ven biển"
+                placeholder="VD: Nhà hàng dê núi Hoa Lư"
                 onChange={(event) => setForm((prev) => ({ ...prev, note: event.target.value }))}
                 className={cn(FIELD_CLASS, 'resize-none py-2.5')}
               />
@@ -261,7 +261,7 @@ function StatusToggle({ active, label, onClick }: StatusToggleProps) {
       onClick={onClick}
       className={cn(
         'rounded-lg py-2 text-sm font-medium transition',
-        active ? 'bg-surface text-ocean shadow-sm' : 'text-ink-faint hover:text-ink-soft',
+        active ? 'bg-surface text-berry shadow-sm' : 'text-ink-faint hover:text-ink-soft',
       )}
     >
       {label}

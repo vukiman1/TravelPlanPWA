@@ -26,7 +26,7 @@ export function TimelineView({ trip, items, onSelect, onAdd }: TimelineViewProps
           <section key={group.dayNumber} className="overflow-hidden rounded-card border border-line bg-surface shadow-card">
             <header className="flex items-center justify-between gap-3 border-b border-line bg-paper/60 px-4 py-3.5 sm:px-5">
               <div className="flex items-center gap-3">
-                <span className="flex size-9 items-center justify-center rounded-xl bg-ocean font-display text-base font-semibold text-paper">
+                <span className="flex size-9 items-center justify-center rounded-xl bg-berry font-display text-base font-semibold text-paper">
                   {group.dayNumber}
                 </span>
                 <div>
@@ -51,7 +51,7 @@ export function TimelineView({ trip, items, onSelect, onAdd }: TimelineViewProps
                 <ol className="space-y-3 border-l-2 border-line pl-5">
                   {group.items.map((item) => (
                     <li key={item.id} className="relative">
-                      <span className="absolute -left-[1.6rem] top-2 size-3 rounded-full border-2 border-surface bg-ocean" />
+                      <span className="absolute -left-[1.6rem] top-2 size-3 rounded-full border-2 border-surface bg-berry" />
                       <button
                         type="button"
                         onClick={() => onSelect(item)}
@@ -86,7 +86,7 @@ export function TimelineView({ trip, items, onSelect, onAdd }: TimelineViewProps
               <button
                 type="button"
                 onClick={() => onAdd(group.dayNumber)}
-                className="mt-3 flex w-full items-center justify-center gap-2 rounded-2xl border border-dashed border-line-strong py-2.5 text-sm font-medium text-ink-soft transition hover:border-ocean/50 hover:text-ocean"
+                className="mt-3 flex w-full items-center justify-center gap-2 rounded-2xl border border-dashed border-line-strong py-2.5 text-sm font-medium text-ink-soft transition hover:border-berry/50 hover:text-berry"
               >
                 <Plus className="size-4" />
                 Thêm hoạt động

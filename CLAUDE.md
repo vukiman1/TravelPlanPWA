@@ -46,7 +46,7 @@ There is **no authentication**. A trip is identified by its unguessable UUID, wh
 
 - **Path alias `@/`** → `src/` (configured in both `vite.config.ts` and `tsconfig.app.json`). Use it for all intra-`src` imports.
 - **UI primitives** are local components in `src/components/ui/` (`Button`, `Select`, `AmountInput`, `ProgressBar`) built on Radix (`@radix-ui/react-dialog`, `@radix-ui/react-select`) + Tailwind. There is no external component library. Compose classes with `cn()` (`src/lib/cn.ts`, thin `clsx` wrapper).
-- **Styling**: Tailwind v4 with the design system defined as CSS variables in `@theme` in `src/index.css` (semantic color tokens like `ocean`, `coral`, `sand`, `ink`; `font-display` Fraunces / `font-sans` Be Vietnam Pro; `rounded-card`, `shadow-card`). Use these tokens, not raw hex.
+- **Styling**: Tailwind v4 with the design system defined as CSS variables in `@theme` in `src/index.css` (semantic color tokens like `berry` (primary), `coral`, `sand`, `ink`; `font-display` Fraunces / `font-sans` Be Vietnam Pro; `rounded-card`, `shadow-card`). Use these tokens, not raw hex.
 - **Money**: format via `src/lib/format.ts` (`formatVnd`, `formatVndCompact`, `parseAmount`). Amounts are integers (VND has no minor unit). `AmountInput` handles digit grouping on input.
 - **User-facing strings are Vietnamese**; code identifiers stay English.
 - **Errors**: throw `SupabaseError` (`src/lib/errors.ts`) from repositories; surface to users with `toast` from `sonner`.

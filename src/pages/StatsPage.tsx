@@ -103,22 +103,22 @@ export function StatsPage() {
           <div className="mt-4 h-[280px]">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={dayData} barGap={6} margin={{ top: 8, right: 8, bottom: 0, left: -8 }}>
-                <XAxis dataKey="name" tickLine={false} axisLine={false} tick={{ fill: '#9C927E', fontSize: 12 }} />
+                <XAxis dataKey="name" tickLine={false} axisLine={false} tick={{ fill: '#A28B95', fontSize: 12 }} />
                 <YAxis
                   tickLine={false}
                   axisLine={false}
                   width={48}
-                  tick={{ fill: '#9C927E', fontSize: 12 }}
+                  tick={{ fill: '#A28B95', fontSize: 12 }}
                   tickFormatter={(value) => formatVndCompact(Number(value))}
                 />
                 <Tooltip
-                  cursor={{ fill: 'rgba(14,79,74,0.06)' }}
+                  cursor={{ fill: 'rgba(168,50,95,0.06)' }}
                   formatter={(value) => formatVnd(Number(value))}
-                  contentStyle={{ borderRadius: 12, border: '1px solid #E6DBC4' }}
+                  contentStyle={{ borderRadius: 12, border: '1px solid #F1DCE3' }}
                 />
                 <Legend iconType="circle" wrapperStyle={{ fontSize: 13 }} />
-                <Bar dataKey="planned" name="Dự kiến" fill="#0E4F4A" radius={[6, 6, 0, 0]} />
-                <Bar dataKey="actual" name="Thực tế" fill="#DD6444" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="planned" name="Dự kiến" fill="#A8325F" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="actual" name="Thực tế" fill="#2E8B6B" radius={[6, 6, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>

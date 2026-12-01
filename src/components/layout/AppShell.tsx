@@ -16,7 +16,7 @@ export function AppShell() {
             <NavDrawer />
             <div className="flex shrink-0 items-center gap-2.5">
               <img src="/app-icon.svg" alt="" className="size-8 rounded-lg shadow-sm" />
-              <span className="font-display text-lg font-semibold text-ocean">{APP_NAME}</span>
+              <span className="font-display text-lg font-semibold text-berry">{APP_NAME}</span>
             </div>
           </div>
           <span className="min-w-0 truncate text-sm font-medium text-ink">
@@ -37,7 +37,7 @@ export function AppShell() {
                 <span
                   className={cn(
                     'flex w-full flex-col items-center gap-1 rounded-2xl px-3 py-2.5 transition-colors',
-                    isActive ? 'bg-ocean/12 text-ocean' : 'text-ink-soft active:bg-line/50',
+                    isActive ? 'bg-berry/12 text-berry' : 'text-ink-soft active:bg-line/50',
                   )}
                 >
                   <Icon className="size-6" />

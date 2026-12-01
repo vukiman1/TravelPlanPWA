@@ -11,12 +11,12 @@ export interface CategoryMeta {
 }
 
 export const CATEGORIES: Record<CategoryId, CategoryMeta> = {
-  accommodation: { id: 'accommodation', label: 'Lưu trú', color: '#0E4F4A', icon: BedDouble },
-  food: { id: 'food', label: 'Ăn uống', color: '#DD6444', icon: UtensilsCrossed },
+  accommodation: { id: 'accommodation', label: 'Lưu trú', color: '#A8325F', icon: BedDouble },
+  food: { id: 'food', label: 'Ăn uống', color: '#D94F34', icon: UtensilsCrossed },
   transport: { id: 'transport', label: 'Di chuyển', color: '#E8A33D', icon: Bus },
   entertainment: { id: 'entertainment', label: 'Giải trí', color: '#2E7DA1', icon: Ticket },
   shopping: { id: 'shopping', label: 'Mua sắm', color: '#8B5A8F', icon: ShoppingBag },
-  other: { id: 'other', label: 'Khác', color: '#9C927E', icon: Tag },
+  other: { id: 'other', label: 'Khác', color: '#A28B95', icon: Tag },
 }
 
 export const CATEGORY_LIST: readonly CategoryMeta[] = CATEGORY_IDS.map((id) => CATEGORIES[id])

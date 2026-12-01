@@ -28,7 +28,7 @@ export function Select({ value, onValueChange, options, id, ariaLabel, className
         aria-label={ariaLabel}
         className={cn(
           'flex h-11 w-full items-center justify-between gap-2 rounded-xl border border-line-strong bg-surface px-3.5 text-left text-ink outline-none transition',
-          'focus:border-ocean focus:ring-2 focus:ring-ocean/20 data-[state=open]:border-ocean',
+          'focus:border-berry focus:ring-2 focus:ring-berry/20 data-[state=open]:border-berry',
           className,
         )}
       >
@@ -53,12 +53,12 @@ export function Select({ value, onValueChange, options, id, ariaLabel, className
               <RSelect.Item
                 key={option.value}
                 value={option.value}
-                className="flex cursor-pointer select-none items-center gap-2 rounded-lg px-2.5 py-2 text-ink outline-none data-[highlighted]:bg-ocean/8 data-[state=checked]:font-semibold"
+                className="flex cursor-pointer select-none items-center gap-2 rounded-lg px-2.5 py-2 text-ink outline-none data-[highlighted]:bg-berry/8 data-[state=checked]:font-semibold"
               >
                 {option.leading}
                 <RSelect.ItemText>{option.label}</RSelect.ItemText>
                 <RSelect.ItemIndicator className="ml-auto">
-                  <Check className="size-4 text-ocean" />
+                  <Check className="size-4 text-berry" />
                 </RSelect.ItemIndicator>
               </RSelect.Item>
             ))}

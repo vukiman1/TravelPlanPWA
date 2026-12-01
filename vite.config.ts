@@ -12,12 +12,12 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'app-icon.svg'],
       manifest: {
-        name: 'Mình Đi Biển — Kế hoạch chuyến đi của hai đứa',
-        short_name: 'Mình Đi Biển',
-        description: 'Kế hoạch cho chuyến đi của hai đứa 🌊',
+        name: 'Mình Đi Ninh Bình — Kế hoạch chuyến đi của hai đứa',
+        short_name: 'Mình Đi Ninh Bình',
+        description: 'Kế hoạch cho chuyến đi của hai đứa ⛰️',
         lang: 'vi',
-        theme_color: '#0E4F4A',
-        background_color: '#F4ECDB',
+        theme_color: '#A8325F',
+        background_color: '#F8EBEE',
         display: 'standalone',
         start_url: '/',
         icons: [

@@ -3,7 +3,7 @@ import type { ReactNode } from 'react'
 import { toast } from 'sonner'
 import { Button } from '@/components/ui/Button'
 import { COUPLE_STORAGE_KEY, DEFAULT_COUPLE } from '@/constants/app'
-import { COTO_TRIP_ID } from '@/constants/trip'
+import { TRIP_ID } from '@/constants/trip'
 import { SupabaseError } from '@/lib/errors'
 import * as itemRepo from '@/repositories/item.repository'
 import * as tripRepo from '@/repositories/trip.repository'
@@ -80,7 +80,7 @@ export function TripProvider({ children }: { children: ReactNode }) {
   const updateTrip = useCallback(
     (patch: Partial<Trip>) => {
       setData((prev) => (prev ? { ...prev, trip: { ...prev.trip, ...patch } } : prev))
-      tripRepo.updateTrip(COTO_TRIP_ID, patch).catch((error) => {
+      tripRepo.updateTrip(TRIP_ID, patch).catch((error) => {
         console.error(error)
         toast.error('Không lưu được thay đổi chuyến đi')
         reload()
@@ -99,7 +99,7 @@ export function TripProvider({ children }: { children: ReactNode }) {
           : [...prev.items, item]
         return { ...prev, items }
       })
-      itemRepo.upsertItem(COTO_TRIP_ID, item).catch((error) => {
+      itemRepo.upsertItem(TRIP_ID, item).catch((error) => {
         console.error(error)
         toast.error('Không lưu được hoạt động')
         reload()
@@ -148,7 +148,7 @@ export function useTripStore(): TripStore {
 function LoadingScreen() {
   return (
     <div className="flex min-h-dvh flex-col items-center justify-center gap-4 text-ink-soft">
-      <div className="size-10 animate-spin rounded-full border-[3px] border-line border-t-ocean" />
+      <div className="size-10 animate-spin rounded-full border-[3px] border-line border-t-berry" />
       <p className="text-sm">Đang tải chuyến đi…</p>
     </div>
   )

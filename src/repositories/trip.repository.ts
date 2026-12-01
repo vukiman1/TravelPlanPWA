@@ -1,7 +1,7 @@
 import { supabase } from '@/lib/supabase'
 import { SupabaseError } from '@/lib/errors'
 import type { Trip } from '@/types/trip'
-import { COTO_TRIP_ID, COTO_TRIP_NAME, DEFAULT_DAY_COUNT } from '@/constants/trip'
+import { TRIP_ID, TRIP_NAME, DEFAULT_DAY_COUNT } from '@/constants/trip'
 
 interface TripRow {
   id: string
@@ -33,8 +33,8 @@ export async function fetchTrip(id: string): Promise<Trip | null> {
 export async function ensureTrip(): Promise<Trip> {
   const { error } = await supabase.from('trips').upsert(
     {
-      id: COTO_TRIP_ID,
-      name: COTO_TRIP_NAME,
+      id: TRIP_ID,
+      name: TRIP_NAME,
       total_budget: 0,
       day_count: DEFAULT_DAY_COUNT,
       start_date: null,
@@ -43,7 +43,7 @@ export async function ensureTrip(): Promise<Trip> {
   )
   if (error) throw new SupabaseError('Không khởi tạo được chuyến đi', error)
 
-  const trip = await fetchTrip(COTO_TRIP_ID)
+  const trip = await fetchTrip(TRIP_ID)
   if (!trip) throw new SupabaseError('Không tải được chuyến đi', new Error('Trip missing after ensure'))
   return trip
 }
